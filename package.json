@@ -1,0 +1,27 @@
+{
+  "name": "vuevn-plugins-inventory",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Inventory plugin scaffold for VueVN (components + types)",
+  "files": [
+    "components",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "vue": ">=3.3.0"
+  },
+  "vuevn": {
+    "id": "inventory",
+    "contributes": {
+      "components": [
+        "components/menu/InventoryMenu.vue"
+      ],
+      "types": [
+        "types/stores/inventory/inventory.ts"
+      ]
+    }
+  }
+}
